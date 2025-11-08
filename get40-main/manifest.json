@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "My TypeScript Chrome Extension",
+  "version": "1.0.0",
+  "description": "A modern Chrome extension built with React + TypeScript + Vite.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "src/background.ts"
+  },
+  "permissions": ["storage", "tabs", "scripting"]
+}
